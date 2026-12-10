@@ -1,2 +1,1 @@
-Experiment 2: Basic Commands of Linux Operating System
 This experiment introduces basic Linux commands used for file and directory navigation, manipulation and viewing. Commands such as ls, cd, cp, mv, rm, cat and less are practised. It also covers whereis and whatis commands to locate programs and understand their functions. This experiment helps students develop basic command-line operating skills.
