@@ -1,0 +1,2 @@
+Experiment 1: Installation, Configuration and Customisation of Linux, GCC Compiler and Makefile
+This experiment focuses on installing and configuring the Linux operating system using Oracle VirtualBox. It introduces the GCC compiler, which is used to compile and execute C programs. It also explains file timestamps and the use of Makefiles to automate program compilation and execution. Through this experiment, students learn the basics of Linux installation, programming and automation.
